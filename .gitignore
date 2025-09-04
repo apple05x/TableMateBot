@@ -1,0 +1,13 @@
+# Virtual Enviroment
+venv/
+__pycache__/
+*.pyc
+
+# Database
+bookings.db
+
+# Secrets
+.env
+
+# Temporary files
+*.log
