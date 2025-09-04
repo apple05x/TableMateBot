@@ -12,5 +12,5 @@ A Telegram bot for booking tables at a cozy cafe. Built with Python and `aiogram
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/cafe_booking_bot.git
-   cd cafe_booking_bot
+   git clone https://github.com/apple05x/TableMateBot.git
+   cd TableMateBot
